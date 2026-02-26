@@ -1,0 +1,15 @@
+/generator/select pythia8
+/generator/pythia8/verbose 0
+/generator/pythia8/read Init:showProcesses = off
+/generator/pythia8/read Init:showMultipartonInteractions = off
+/generator/pythia8/read Init:showChangedSettings = off
+/generator/pythia8/read Init:showChangedParticleData = off
+
+/generator/pythia8/read HardQCD:all = on
+/tracking/storeTrajectory 1
+/generator/pythia8/QuarkGluon 2
+/generator/pythia8/minEnergy 20
+/generator/pythia8/maxEnergy 200
+/generator/pythia8/minEta -2.5
+/generator/pythia8/maxEta 2.5
+/run/beamOn 200
